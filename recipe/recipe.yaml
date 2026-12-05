@@ -1,7 +1,7 @@
 context:
-  version: "15.1.0"
+  version: "15.2.1"
   name: idyntree
-  build: 1
+  build: 0
 
 recipe:
   name: ${{ name }}-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/gbionics/idyntree/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: ddff2ea97fa1a9728936239b4bd9cf11468ec2384b9d5dde8b7a339082053283
+  sha256: 651ba4bd0c907eaa0f968585f0e35e4eedf48faac17885be77196456e1685b6f
 
 build:
   number: ${{ build }}
